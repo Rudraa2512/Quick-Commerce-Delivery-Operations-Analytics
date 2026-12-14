@@ -59,7 +59,7 @@ An end-to-end business analytics project for a quick-commerce platform, covering
 
 The model includes orders, order items, customers, products, delivery performance, customer feedback and inventory. It contains 2,500 customer master records and 268 products.
 
-The [reference project](https://github.com/kunaltopare01/blinkit-orders-analytics-dashboard) reports 5,000 orders, while this implementation contains 1,061. The exact reason for the difference remains unverified. All KPIs above reflect the locally analysed data.
+The exact reason for the difference remains unverified. All KPIs above reflect the locally analysed data.
 
 Order-item values do not reconcile with order totals, so product revenue is excluded. The damage-to-receipt ratio is not a verified wastage rate because stock balances and expiry data are unavailable. Repeat purchasing is measured within the observed period, not as lifetime retention. This is a portfolio analysis, not verified internal Blinkit data.
 
@@ -71,7 +71,5 @@ Order-item values do not reconcile with order totals, so product revenue is excl
 4. Open the Power BI report in the `dashboard/` folder and configure local database credentials if refreshing the data.
 
 ## Acknowledgements & Author
-
-Dataset and project reference: [Kunal Topare — Blinkit Orders Analytics Dashboard](https://github.com/kunaltopare01/blinkit-orders-analytics-dashboard).
 
 **Rudraa Dadhich** · [GitHub](https://github.com/Rudraa2512)
